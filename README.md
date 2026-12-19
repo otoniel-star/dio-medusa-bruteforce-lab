@@ -1,4 +1,5 @@
-# Laboratório de Cibersegurança Medusa
+# Laboratório de Cibersegurança com Medusa-Kalilinux
+
 
 ## Enumeração, força bruta e mitigação — DIO
 
