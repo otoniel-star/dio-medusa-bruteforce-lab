@@ -1,4 +1,4 @@
-# Laboratório de Cibersegurança
+# Laboratório de Cibersegurança Medusa
 
 ## Enumeração, força bruta e mitigação — DIO
 
